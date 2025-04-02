@@ -10,4 +10,24 @@
 1. **Cloner le projet**
    ```sh
    git clone https://github.com/DevZakariaAz/TechLab-Pro.git
-   cd TechLab-Pro
+   cd TechLab-Pro 
+  ```
+2. **Installer les dépendances**
+
+   ```sh
+   composer install
+   npm install
+   ```
+
+3. **Configurer l’environnement**
+
+   ```sh
+   cp .env.example .env
+   php artisan key:generate
+   ```
+
+4. **Lancer le projet**
+
+   ```sh
+   php artisan serve
+   ```
