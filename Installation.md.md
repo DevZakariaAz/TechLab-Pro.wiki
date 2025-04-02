@@ -11,7 +11,8 @@
    ```sh
    git clone https://github.com/DevZakariaAz/TechLab-Pro.git
    cd TechLab-Pro 
-  ```
+   ```
+
 2. **Installer les dépendances**
 
    ```sh
